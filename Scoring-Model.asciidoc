@@ -8,7 +8,6 @@ Drive time constraint:
 -inf if drive time exceeds total
 
 
-
 Variety:
 -1 per activity with similar keyword
 
@@ -18,5 +17,18 @@ Rating:
 
 Review Count:
 + num_reviews * 0.1
+
+
+Food: 
+-inf if no food
+
+Breakfast hours:
++30(if between 8 - 10) - 1 * minutes outside of range
+
++30(if between 11 - 2) - 1 * minutes outside of range
+
++30(if between 5:30 - 7:30) - 1 * minutes outside of range
+
+
 
 
