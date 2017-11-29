@@ -1,8 +1,10 @@
 Must Do: 
 * Get code working to a final level
  * Fix giant domain
+ * Ternary constraints - deeksha
 
-*** Create a scoring mechanism**
+
+*** Create a scoring mechanism** - Rob
 *** Error analysis**
 * Poster
 
