@@ -34,7 +34,7 @@ Dinner hours:
 
 
 Time between meals: 
-60( if >= 4 and <= 6) * 1- minutes outside of range
+60( if >= 4 and <= 6) * 1 - minutes outside of range
 
 
 
