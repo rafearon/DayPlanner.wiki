@@ -1,7 +1,10 @@
-Must DO: 
+Must Do: 
 * Get code working to a final level
-* Create a scoring mechanism
-* Error analysis
+ * Fix giant domain
+
+*** Create a scoring mechanism**
+*** Error analysis**
+* Poster
 
 Optional do:
 * Front end UI
